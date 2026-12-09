@@ -1,0 +1,1 @@
+{"name":"OkayNoDelete","description":"Keeps deleted messages (text, images, GIFs) on screen until Discord refreshes the channel","authors":[{"name":"MAJEstuck"}],"main":"index.js","vendetta":{"icon":"ic_message_delete"},"hash":"e72678bb5ecebf1af52a017ceba43b6f7aae65d5c274dee1b914def7deeba5d9"}
